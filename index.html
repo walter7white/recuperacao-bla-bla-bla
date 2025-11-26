@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sokoban - Minha Fase</title>
+<link rel="stylesheet" href="style.css"></head>
+
+<body>
+    <div class="container">
+        <h1>Minha Fase do Sokoban</h1>
+
+        <div class="info">
+            <p><strong>Instruções:</strong> Use as teclas WASD ou setas para mover o jogador (🔵) e empurrar as caixas
+                (🟫) para os objetivos (🟩)</p>
+            <p>Movimentos realizados: <span id="movementCount" class="movement-counter">0</span>/5</p>
+            <p id="message"></p>
+        </div>
+
+        <div class="game-board" id="board"></div>
+
+        <div class="info">
+            <button onclick="resetGame()">Reiniciar Fase</button>
+            <p><strong>Desafio:</strong> Resolva em 5 movimentos ou menos!</p>
+        </div>
+    </div>
+
+    <script src="sokoban.js"></script>
+</body>
+
+</html>
