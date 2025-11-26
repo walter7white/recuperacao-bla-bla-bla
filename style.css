@@ -1,0 +1,69 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.container {
+    margin: 20px;
+    text-align: center;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(5, 60px);
+    grid-template-rows: repeat(5, 60px);
+    gap: 2px;
+    background-color: #333;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.cell {
+    width: 60px;
+    height: 60px;
+    background-color: #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.player {
+    background-color: #3498db; /* Azul para o jogador (🔵) */
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+.box {
+    background-color: #8B4513; /* Marrom para a caixa (🟫) */
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+}
+
+.target {
+    background-color: #2ecc71; /* Verde para o objetivo (🟩) */
+    border: 2px dashed #27ae60;
+}
+
+.box-on-target {
+    /* Cor de destaque para caixa no objetivo (Poderia ser um vermelho suave ou amarelo) */
+    background-color: #e74c3c;
+}
+
+.info {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: white;
+    border-radius: 5px;
+    width: 300px;
+}
+
+.movement-counter {
+    font-weight: bold;
+    color: #e74c3c;
+}
